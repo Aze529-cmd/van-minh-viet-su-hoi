@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Văn Minh Việt Sử Hội</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f5f5f5; }
+    header { background: #8B0000; color: white; padding: 20px; text-align: center; }
+    nav { background: #333; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; }
+    section { padding: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    footer { background: #333; color: white; text-align: center; padding: 15px; }
+    input, textarea { width: 100%; padding: 10px; margin-top: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { margin-top: 10px; padding: 10px; background: #8B0000; color: white; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Văn Minh Việt Sử Hội</h1>
+  <p>Bảo tồn và lan tỏa giá trị lịch sử Việt Nam</p>
+</header>
+
+<nav>
+  <a href="#about">Giới thiệu</a>
+  <a href="#activities">Hoạt động</a>
+  <a href="#join">Tham gia</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+    <h2>Giới thiệu</h2>
+    <p>Văn Minh Việt Sử Hội là cộng đồng dành cho những người yêu thích lịch sử Việt Nam, với mục tiêu bảo tồn, nghiên cứu và lan tỏa các giá trị văn hóa - lịch sử dân tộc.</p>
+  </div>
+</section>
+
+<section id="activities">
+  <div class="card">
+    <h2>Hoạt động</h2>
+    <ul>
+      <li>Tổ chức sự kiện lịch sử</li>
+      <li>Chia sẻ kiến thức Việt Sử</li>
+      <li>Thiết kế nội dung sáng tạo (ảnh, video)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="join">
+  <div class="card">
+    <h2>Đăng ký tham gia</h2>
+    <form onsubmit="submitForm(event)">
+      <label>Họ và tên</label>
+      <input type="text" id="name" required>
+
+      <label>Email</label>
+      <input type="email" id="email" required>
+
+      <label>Sở thích / Vai trò mong muốn</label>
+      <input type="text" id="interest">
+
+      <label>Lý do tham gia</label>
+      <textarea id="reason"></textarea>
+
+      <button type="submit">Gửi đăng ký</button>
+    </form>
+    <p id="message"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Văn Minh Việt Sử Hội</p>
+</footer>
+
+<script>
+  function submitForm(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    document.getElementById('message').innerText = "Cảm ơn " + name + " đã đăng ký!";
+  }
+</script>
+
+</body>
+</html>
